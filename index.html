@@ -70,7 +70,14 @@
       }
     </script>
     <script src="site.js" defer></script>
-  </head>
+    <style>
+    .missions .mission-archive { grid-column: 1 / -1; min-width: 0; }
+    .missions .mission-archive .carousel-track { grid-auto-columns: calc((100% - 28px) / 2); gap: 28px; }
+    @media (max-width: 780px) {
+      .missions .mission-archive .carousel-track { grid-auto-columns: 100%; gap: 16px; }
+    }
+  </style>
+</head>
   <body>
     <a class="skip-link" href="#main-content">Vai al contenuto</a>
 
@@ -250,7 +257,16 @@
             </div>
           </header>
           <div class="mission-grid">
-            <a class="mission-card mission-card-current" href="https://www.youtube.com/watch?v=yuBz8uw2P5A" target="_blank" rel="noopener noreferrer">
+            <a class="mission-card mission-card-current" href="https://www.youtube.com/watch?v=4AkjlDDdwYw" target="_blank" rel="noopener noreferrer">
+              <img class="mission-art mission-video-thumb" src="https://img.youtube.com/vi/4AkjlDDdwYw/maxresdefault.jpg" alt="Copertina della nuova puntata di CasAvventura" width="1280" height="720" loading="lazy" />
+              <h3 class="visually-hidden">La nuova Missione di CasAvventura</h3>
+              <p>Una nuova avventura ti aspetta nella Casa. Sei pronto a scoprire cosa succede?</p>
+              <span class="button button-primary">Scopri la Missione <span aria-hidden="true">→</span></span>
+            </a>
+            <div class="carousel-shell mission-archive" data-carousel>
+              <button class="carousel-button carousel-button-prev" type="button" aria-label="Missioni più recenti" aria-controls="missions-carousel" disabled><span aria-hidden="true">‹</span></button>
+              <div class="carousel-track" id="missions-carousel" tabindex="0" aria-label="Missioni precedenti">
+            <a class="mission-card" href="https://www.youtube.com/watch?v=yuBz8uw2P5A" target="_blank" rel="noopener noreferrer">
               <img class="mission-art mission-video-thumb" src="https://img.youtube.com/vi/yuBz8uw2P5A/maxresdefault.jpg" alt="Copertina della Missione 004: la porta invisibile" width="1280" height="720" loading="lazy" />
               <h3 class="visually-hidden">Missione 004: La porta invisibile</h3>
               <p>Una porta invisibile si nasconde da qualche parte nella Casa… ma come si trova una porta che non esiste?</p>
@@ -268,6 +284,9 @@
               <p>Una scatola misteriosa, una mappa e nuovi indizi da scoprire insieme.</p>
               <span class="button button-primary">Scopri la Missione <span aria-hidden="true">→</span></span>
             </a>
+              </div>
+              <button class="carousel-button carousel-button-next" type="button" aria-label="Missioni precedenti" aria-controls="missions-carousel" disabled><span aria-hidden="true">›</span></button>
+            </div>
           </div>
         </div>
       </section>
