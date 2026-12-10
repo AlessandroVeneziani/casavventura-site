@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="theme-color" content="#0e4c5a"><meta name="description" content="Entra nel mondo CasAvventura: guarda la prima Missione e scopri il Club, i disegni da colorare per bambini e le attività per famiglie in arrivo.">
+<meta name="theme-color" content="#0e4c5a"><meta name="description" content="Entra nel mondo CasAvventura: guarda la prima Missione e scarica disegni da colorare per bambini, anche di Natale, da stampare e vivere in famiglia.">
 <title>I CasAvventura: Missioni e disegni da colorare per bambini</title><link rel="canonical" href="https://casavventura.it/i-casavventura/"><link rel="icon" href="../favicon.svg"><link rel="stylesheet" href="../styles.css">
 <script src="../site.js" defer></script>
 <style>
@@ -71,6 +71,7 @@
 .mission-form-note a{color:var(--color-teal);text-decoration:underline}
 .mission-library{margin-top:clamp(48px,6vw,80px)}
 .mission-library-heading{text-align:center;margin:0 auto 26px;max-width:760px}
+.coloring-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:0 0 42px}.coloring-card{display:flex;flex-direction:column;background:#fff;border-radius:var(--radius-card);padding:16px;box-shadow:var(--shadow-soft)}.coloring-card img{display:block;width:100%;height:auto;aspect-ratio:506/716;object-fit:contain;background:#fff;border:1px solid var(--color-parchment);margin-bottom:16px}.coloring-card h3{margin:0 0 14px;color:var(--color-teal-dark);font:700 1.15rem/1.2 var(--font-display)}.coloring-card .button{width:100%;margin-top:auto}@media(max-width:850px){.coloring-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.coloring-grid{grid-template-columns:1fr}}
 .mission-library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .mission-library-card{display:flex;flex-direction:column;align-items:flex-start}
 .mission-library-card .club-label{font-size:.78rem}
@@ -130,11 +131,17 @@
    <p class="mission-form-note" id="club-unavailable">Il servizio email è in preparazione: la richiesta dei materiali non è ancora attiva. Per informazioni sulla privacy, <a href="mailto:casavventura@alessandroveneziani.it?subject=Informazioni%20Privacy">contattaci</a>.</p>
   </div>
   <section class="mission-library" id="biblioteca-missioni" aria-labelledby="library-title">
-   <header class="mission-library-heading"><p class="club-label">Materiali da scoprire</p><h2 id="library-title">La tua <span>Biblioteca delle Missioni</span></h2><p>Le avventure più belle continuano anche a casa.</p><p>Stiamo preparando disegni da colorare per bambini con Bimbi del Rio e Gatto Jasper, insieme a una raccolta di disegni natalizi e a una Missione da vivere in famiglia. I materiali saranno accessibili all’apertura del Club.</p></header>
+   <header class="mission-library-heading"><p class="club-label">Materiali da scoprire</p><h2 id="library-title">La tua <span>Biblioteca delle Missioni</span></h2><p>Le avventure più belle continuano anche a casa.</p><p>Scarica subito quattro disegni da colorare per bambini con Bimbi del Rio e Gatto Jasper, incluso un disegno di Natale. La raccolta completa e una Missione da vivere in famiglia saranno disponibili con il Club.</p></header>
+<div class="coloring-grid" aria-label="Disegni da colorare gratuiti">
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-scatola-misteriosa.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper scoprono una scatola misteriosa" width="456" height="644" loading="lazy" decoding="async"><h3>La scatola misteriosa</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-scatola-misteriosa.pdf" download>Scarica il disegno PDF</a></article>
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-in-cucina.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper preparano qualcosa in cucina" width="456" height="644" loading="lazy" decoding="async"><h3>Tutti in cucina</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-in-cucina.pdf" download>Scarica il disegno PDF</a></article>
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-super-avventura.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper in una super avventura" width="456" height="644" loading="lazy" decoding="async"><h3>Una super avventura</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-super-avventura.pdf" download>Scarica il disegno PDF</a></article>
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-natale.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper festeggiano il Natale" width="456" height="644" loading="lazy" decoding="async"><h3>Natale a CasAvventura</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-natale.pdf" download>Scarica il disegno PDF</a></article>
+</div>
    <div class="mission-library-grid">
     <article class="mission-library-card"><p class="club-label">Missione da fare a casa</p><h3>La prima Missione</h3><p>Un’avventura da preparare e vivere insieme. Il materiale è in preparazione.</p><button class="button button-secondary" type="button" disabled>Missione in arrivo</button></article>
-    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>CasAvventura da colorare</h3><p>Disegni da colorare per bambini ispirati ai protagonisti di CasAvventura, per giocare insieme tutto l’anno.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
-    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>Il Natale di CasAvventura</h3><p>Disegni di Natale da colorare per bambini, per portare un po’ di CasAvventura anche durante le feste.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
+    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>CasAvventura da colorare</h3><p>La raccolta completa dei disegni di CasAvventura, per continuare a giocare tutto l’anno.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
+    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>Il Natale di CasAvventura</h3><p>La raccolta completa di disegni natalizi da colorare per bambini.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
    </div>
   </section>
  </div>
