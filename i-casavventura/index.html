@@ -80,6 +80,17 @@
 @media(max-width:850px){.mission-club-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-library-grid{grid-template-columns:1fr}}
 @media(max-width:560px){.mission-club-cards{grid-template-columns:1fr}.mission-club-fields{flex-direction:column}.mission-club-fields .button,.mission-library-card .button{width:100%}.mission-club-form{padding:24px 18px}}
 
+
+/* Rifinitura della gerarchia e controlli audio reali. */
+.club-hero h1{font-size:clamp(3rem,4.5vw,4.65rem);text-wrap:balance}
+.mission-library{margin-top:0}
+.mission-club-form p{margin-bottom:0}
+.approved-dance-desktop audio{display:block;position:absolute;left:60.8%;top:57%;width:31.6%;height:7.3%;border-radius:999px}
+.approved-dance-desktop .approved-video-hit{display:flex;align-items:center;justify-content:center;gap:.45em;background:#f4511e;color:#fff;font:800 clamp(12px,1.65vw,25px)/1 var(--font-body);text-decoration:none;box-shadow:0 3px 4px rgba(73,34,8,.35)}
+.approved-mobile-volume{display:flex;align-items:center;gap:14px;color:var(--color-teal-dark);font-weight:800;margin:0 0 16px}
+.approved-mobile-volume input{flex:1;accent-color:var(--color-orange)}
+@media(max-width:760px){.club-hero h1{font-size:clamp(2.5rem,10vw,3rem)}.approved-dance-desktop audio{display:none}}
+
 </style></head>
 <body class="club-page"><a class="skip-link" href="#main-content">Vai al contenuto</a>
 <header class="site-header">
@@ -92,7 +103,7 @@
     <a class="button button-primary header-cta" href="https://www.youtube.com/playlist?list=PLPsmUCACW2MM" target="_blank" rel="noopener noreferrer">Guarda gli episodi <span aria-hidden="true">→</span></a>
   </div>
 </header>
-<main id="main-content"><section class="club-hero"><div class="container club-hero-inner"><div><a class="club-back" href="../#chi-ci-vive">← Torna alla Casa</a><p class="club-kicker">La community della Casa</p><h1>Diventa anche tu <span>un CasAvventura.</span></h1><p class="club-intro">Guarda le nostre Missioni, conosci Bimbi del Rio e Gatto Jasper e scopri come trasformare anche la tua casa in un’avventura.</p><div class="club-actions"><a class="button button-primary" href="#prima-missione">Guarda la prima Missione <span aria-hidden="true">→</span></a><a class="button button-secondary" href="#club-missioni">Scopri il Club delle Missioni <span aria-hidden="true">→</span></a></div><div class="club-values" aria-label="I valori dei CasAvventura"><span class="club-value"><img src="../public/i-casavventura/home-zampa.webp" alt="">Squadra</span><span class="club-value"><img src="../public/i-casavventura/home-lampadina.webp" alt="">Curiosità</span><span class="club-value"><img src="../public/icons/avventura.svg" alt="">Avventura</span><span class="club-value"><img src="../public/i-casavventura/home-cuore.webp" alt="">Sorpresa</span></div></div><div class="club-hero-art"><img class="club-hero-photo" src="../public/hero-i-casavventura.webp" alt="Alex, Eugenio, Bimbi e Jasper a CasAvventura"><span class="club-note">Ogni giorno<br>può diventare<br>un’avventura!</span></div></div></section>
+<main id="main-content"><section class="club-hero"><div class="container club-hero-inner"><div><a class="club-back" href="../#chi-ci-vive">← Torna alla Casa</a><p class="club-kicker">La community della Casa</p><h1>Diventa anche tu <span>un CasAvventura.</span></h1><p class="club-intro">Guarda le nostre Missioni, conosci Bimbi del Rio e Gatto Jasper e scopri come trasformare anche la tua casa in un’avventura.</p><div class="club-actions"><a class="button button-primary" href="#prima-missione">Guarda la prima Missione <span aria-hidden="true">→</span></a><a class="button button-secondary" href="#biblioteca-missioni">Scarica i disegni <span aria-hidden="true">→</span></a></div><div class="club-values" aria-label="I valori dei CasAvventura"><span class="club-value"><img src="../public/i-casavventura/home-zampa.webp" alt="">Squadra</span><span class="club-value"><img src="../public/i-casavventura/home-lampadina.webp" alt="">Curiosità</span><span class="club-value"><img src="../public/icons/avventura.svg" alt="">Avventura</span><span class="club-value"><img src="../public/i-casavventura/home-cuore.webp" alt="">Sorpresa</span></div></div><div class="club-hero-art"><img class="club-hero-photo" src="../public/hero-i-casavventura.webp" alt="Alex, Eugenio, Bimbi e Jasper a CasAvventura"><span class="club-note">Ogni giorno<br>può diventare<br>un’avventura!</span></div></div></section>
 
 <section class="club-section club-first-mission" id="prima-missione" aria-labelledby="first-mission-title">
  <div class="container club-mission-grid">
@@ -108,6 +119,22 @@
  </div>
 </section>
 
+<section class="club-section mission-club" aria-label="Disegni e materiali">
+  <section class="mission-library container" id="biblioteca-missioni" aria-labelledby="library-title">
+   <header class="mission-library-heading"><p class="club-label">Materiali da scoprire</p><h2 id="library-title">La tua <span>Biblioteca delle Missioni</span></h2><p>Le avventure più belle continuano anche a casa.</p><p>Scarica subito quattro disegni da colorare per bambini con Bimbi del Rio e Gatto Jasper, incluso un disegno di Natale. La raccolta completa e una Missione da vivere in famiglia saranno disponibili con il Club.</p></header>
+<div class="coloring-grid" aria-label="Disegni da colorare gratuiti">
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-scatola-misteriosa.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper scoprono una scatola misteriosa" width="456" height="644" loading="lazy" decoding="async"><h3>La scatola misteriosa</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-scatola-misteriosa.pdf" download>Scarica il disegno PDF</a></article>
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-in-cucina.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper preparano qualcosa in cucina" width="456" height="644" loading="lazy" decoding="async"><h3>Tutti in cucina</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-in-cucina.pdf" download>Scarica il disegno PDF</a></article>
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-super-avventura.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper in una super avventura" width="456" height="644" loading="lazy" decoding="async"><h3>Una super avventura</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-super-avventura.pdf" download>Scarica il disegno PDF</a></article>
+  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-natale.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper festeggiano il Natale" width="456" height="644" loading="lazy" decoding="async"><h3>Natale a CasAvventura</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-natale.pdf" download>Scarica il disegno PDF</a></article>
+</div>
+   <div class="mission-library-grid">
+    <article class="mission-library-card"><p class="club-label">Missione da fare a casa</p><h3>La prima Missione</h3><p>Un’avventura da preparare e vivere insieme. Il materiale è in preparazione.</p><button class="button button-secondary" type="button" disabled>Missione in arrivo</button></article>
+    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>CasAvventura da colorare</h3><p>La raccolta completa dei disegni di CasAvventura, per continuare a giocare tutto l’anno.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
+    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>Il Natale di CasAvventura</h3><p>La raccolta completa di disegni natalizi da colorare per bambini.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
+   </div>
+  </section>
+</section>
 <section class="club-section mission-club" id="club-missioni" aria-labelledby="club-missioni-title">
  <div class="container">
   <header class="mission-club-heading">
@@ -124,35 +151,20 @@
   </div>
   <div class="mission-club-form" aria-labelledby="club-form-title">
    <h3 id="club-form-title">Genitori, la prossima Missione è per voi!</h3>
-   <p>Presto potrete richiedere i materiali di CasAvventura e scegliere se ricevere nuove avventure via email.</p>
-   <label for="club-email">La tua email</label>
-   <div class="mission-club-fields"><input id="club-email" type="email" autocomplete="email" placeholder="nome@esempio.it" disabled aria-describedby="club-unavailable"><button class="button button-primary" type="button" disabled>Ricevi i materiali della Missione</button></div>
-   <label class="mission-consent"><input type="checkbox" disabled> <span>Desidero ricevere via email le nuove Missioni, i giochi e le novità di CasAvventura. <strong>(Facoltativo)</strong></span></label>
-   <p class="mission-form-note" id="club-unavailable">Il servizio email è in preparazione: la richiesta dei materiali non è ancora attiva. Per informazioni sulla privacy, <a href="mailto:casavventura@alessandroveneziani.it?subject=Informazioni%20Privacy">contattaci</a>.</p>
+   <p>Il Club delle Missioni è in preparazione. Presto potrete richiedere la raccolta completa dei disegni e scoprire nuove avventure da vivere insieme.</p>
   </div>
-  <section class="mission-library" id="biblioteca-missioni" aria-labelledby="library-title">
-   <header class="mission-library-heading"><p class="club-label">Materiali da scoprire</p><h2 id="library-title">La tua <span>Biblioteca delle Missioni</span></h2><p>Le avventure più belle continuano anche a casa.</p><p>Scarica subito quattro disegni da colorare per bambini con Bimbi del Rio e Gatto Jasper, incluso un disegno di Natale. La raccolta completa e una Missione da vivere in famiglia saranno disponibili con il Club.</p></header>
-<div class="coloring-grid" aria-label="Disegni da colorare gratuiti">
-  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-scatola-misteriosa.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper scoprono una scatola misteriosa" width="456" height="644" loading="lazy" decoding="async"><h3>La scatola misteriosa</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-scatola-misteriosa.pdf" download>Scarica il disegno PDF</a></article>
-  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-in-cucina.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper preparano qualcosa in cucina" width="456" height="644" loading="lazy" decoding="async"><h3>Tutti in cucina</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-in-cucina.pdf" download>Scarica il disegno PDF</a></article>
-  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-super-avventura.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper in una super avventura" width="456" height="644" loading="lazy" decoding="async"><h3>Una super avventura</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-super-avventura.pdf" download>Scarica il disegno PDF</a></article>
-  <article class="coloring-card"><img src="../public/i-casavventura/disegni/casavventura-natale.webp" alt="Disegno da colorare: Alex, Eugenio, Bimbi e Jasper festeggiano il Natale" width="456" height="644" loading="lazy" decoding="async"><h3>Natale a CasAvventura</h3><a class="button button-primary" href="../public/i-casavventura/disegni/casavventura-natale.pdf" download>Scarica il disegno PDF</a></article>
-</div>
-   <div class="mission-library-grid">
-    <article class="mission-library-card"><p class="club-label">Missione da fare a casa</p><h3>La prima Missione</h3><p>Un’avventura da preparare e vivere insieme. Il materiale è in preparazione.</p><button class="button button-secondary" type="button" disabled>Missione in arrivo</button></article>
-    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>CasAvventura da colorare</h3><p>La raccolta completa dei disegni di CasAvventura, per continuare a giocare tutto l’anno.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
-    <article class="mission-library-card"><p class="club-label">Disegni da colorare</p><h3>Il Natale di CasAvventura</h3><p>La raccolta completa di disegni natalizi da colorare per bambini.</p><button class="button button-secondary" type="button" disabled>Disponibile all’apertura del Club</button></article>
-   </div>
-  </section>
+
  </div>
 </section>
 <section class="club-section"><div class="container"><header class="club-heading"><p class="club-label">Il tuo posto nella Casa</p><h2>Da dove <span>vuoi entrare?</span></h2><p>Tre porte. Una Casa. Mille avventure.</p></header><div class="club-door-grid"><article class="club-door"><img class="club-door-photo" loading="lazy" decoding="async" src="../public/porta-missioni.webp" alt="Alex e Bimbi del Rio sulle tracce degli indizi"><h3>Guarda le Missioni</h3><p>Ogni Missione parte da un indizio. E non finisce mai come previsto.</p><a href="https://www.youtube.com/playlist?list=PLPsmUCACW2MM" target="_blank" rel="noopener noreferrer">Entra nella Missione →</a></article><article class="club-door"><img class="club-door-photo" loading="lazy" decoding="async" src="../public/porta-gioca-indovina.webp" alt="Jasper pronto a scegliere una risposta nel gioco CasAvventura"><h3>Gioca e indovina</h3><p>Osserva, raccogli gli indizi e metti alla prova la tua intuizione.</p><a href="https://www.youtube.com/playlist?list=PLfNiM0KgQefM" target="_blank" rel="noopener noreferrer">Gioca ora →</a></article><article class="club-door"><img class="club-door-photo" loading="lazy" decoding="async" src="../public/porta-teorie.webp" alt="La bacheca delle teorie e degli indizi di CasAvventura"><h3>Lascia la tua teoria</h3><p>Nei commenti ogni idea conta: raccontaci cosa pensi che succederà.</p><a href="https://www.youtube.com/@CasAvventura/community" target="_blank" rel="noopener noreferrer">Scrivi la tua teoria →</a></article></div></div></section>
+
+<section class="club-section club-board"><div class="container"><header class="club-heading"><p class="club-label">La Bacheca della Casa</p><h2>Le idee possono diventare <span>Missioni.</span></h2><p>Qui raccogliamo domande, indizi e teorie da cui far partire nuove avventure.</p></header><div class="club-board-grid"><article class="club-pin"><h3>La domanda della settimana</h3><p>Dove dovrebbe portarci Bimbi nella prossima Missione?</p><a href="https://www.youtube.com/@CasAvventura/community" target="_blank">Lascia un’idea →</a></article><article class="club-pin"><h3>Il caso da risolvere</h3><p>Quale mistero affideresti ad Alex, Bimbi e Jasper?</p><a href="https://www.youtube.com/playlist?list=PLZn339Wxx0XM" target="_blank">Guarda i Casi →</a></article><article class="club-pin"><h3>Teorie e sorprese</h3><p>Le idee più curiose della community possono aprire una nuova porta della Casa.</p><a href="https://www.youtube.com/@CasAvventura/community" target="_blank">Vai alla Community →</a></article></div></div></section>
+<section class="club-section club-pact"><div class="container club-parchment"><header class="club-heading"><p class="club-label">Il Patto dei CasAvventura</p><h2>Tre cose importanti, <span>da portare sempre con te.</span></h2></header><div class="club-pact-grid"><article class="club-pact-item"><img src="../public/i-casavventura/home-lampadina.webp" alt=""><h3>Curiosità</h3><p>Facciamo domande e guardiamo meglio.</p></article><article class="club-pact-item"><img src="../public/i-casavventura/home-cuore.webp" alt=""><h3>Gentilezza</h3><p>Ci prendiamo cura di persone, animali e idee.</p></article><article class="club-pact-item"><img src="../public/icons/avventura.svg" alt=""><h3>Immaginazione</h3><p>Le cose normali possono diventare avventure.</p></article></div></div></section>
 <section class="club-section club-dance club-dance-approved" aria-label="Balla con noi">
   <div class="approved-dance-desktop">
     <img loading="lazy" decoding="async" src="../public/i-casavventura/balla-con-noi-desktop.webp" alt="Balla con noi di CasAvventura: Alex, Eugenio, Bimbi e Jasper" />
-    <audio id="balla-con-noi-audio" preload="none"><source src="../public/i-casavventura/balla-con-noi.mp3" type="audio/mpeg"></audio>
-    <button class="approved-audio-hit" type="button" aria-label="Ascolta Balla con noi"></button>
-    <a class="approved-video-hit" href="https://youtube.com/shorts/-8sJJFfC57g" target="_blank" rel="noopener noreferrer" aria-label="Guarda il primo video di Balla con noi"></a>
+    <audio id="balla-con-noi-audio" controls preload="none" aria-label="Ascolta Balla con noi"><source src="../public/i-casavventura/balla-con-noi.mp3" type="audio/mpeg"></audio>
+    <a class="approved-video-hit" href="https://youtube.com/shorts/-8sJJFfC57g" target="_blank" rel="noopener noreferrer">Impara i primi passi <span aria-hidden="true">→</span></a>
   </div>
   <div class="approved-dance-mobile">
     <img class="approved-mobile-cover" loading="lazy" decoding="async" src="../public/i-casavventura/balla-con-noi-mobile.webp" alt="Copertina ufficiale Balla con noi di CasAvventura" />
@@ -161,13 +173,12 @@
       <h2>Entra nella <span>Casa.</span></h2>
       <p>Qui Jasper commenta tutto, Bimbi inventa piani improbabili e ogni giorno può diventare una Missione.</p>
       <p class="approved-mobile-strong">Impara il ballo di CasAvventura e balla insieme a noi!</p>
-      <button class="approved-mobile-play" type="button" aria-controls="balla-con-noi-audio">▶ Ascolta il brano completo</button>
-      <a class="button button-primary" href="https://youtube.com/shorts/-8sJJFfC57g" target="_blank" rel="noopener noreferrer">Guarda il primo video →</a>
+      <button class="approved-mobile-play" type="button" aria-controls="balla-con-noi-audio" aria-pressed="false">▶ Ascolta il brano completo</button>
+      <label class="approved-mobile-volume" for="balla-volume">Volume <input type="range" id="balla-volume" min="0" max="1" step="0.05" value="1" aria-controls="balla-con-noi-audio"></label>
+      <a class="button button-primary" href="https://youtube.com/shorts/-8sJJFfC57g" target="_blank" rel="noopener noreferrer">Impara i primi passi →</a>
     </div>
   </div>
 </section>
-<section class="club-section club-board"><div class="container"><header class="club-heading"><p class="club-label">La Bacheca della Casa</p><h2>Le idee possono diventare <span>Missioni.</span></h2><p>Qui raccogliamo domande, indizi e teorie da cui far partire nuove avventure.</p></header><div class="club-board-grid"><article class="club-pin"><h3>La domanda della settimana</h3><p>Dove dovrebbe portarci Bimbi nella prossima Missione?</p><a href="https://www.youtube.com/@CasAvventura/community" target="_blank">Lascia un’idea →</a></article><article class="club-pin"><h3>Il caso da risolvere</h3><p>Quale mistero affideresti ad Alex, Bimbi e Jasper?</p><a href="https://www.youtube.com/playlist?list=PLZn339Wxx0XM" target="_blank">Guarda i Casi →</a></article><article class="club-pin"><h3>Teorie e sorprese</h3><p>Le idee più curiose della community possono aprire una nuova porta della Casa.</p><a href="https://www.youtube.com/@CasAvventura/community" target="_blank">Vai alla Community →</a></article></div></div></section>
-<section class="club-section club-pact"><div class="container club-parchment"><header class="club-heading"><p class="club-label">Il Patto dei CasAvventura</p><h2>Tre cose importanti, <span>da portare sempre con te.</span></h2></header><div class="club-pact-grid"><article class="club-pact-item"><img src="../public/i-casavventura/home-lampadina.webp" alt=""><h3>Curiosità</h3><p>Facciamo domande e guardiamo meglio.</p></article><article class="club-pact-item"><img src="../public/i-casavventura/home-cuore.webp" alt=""><h3>Gentilezza</h3><p>Ci prendiamo cura di persone, animali e idee.</p></article><article class="club-pact-item"><img src="../public/icons/avventura.svg" alt=""><h3>Immaginazione</h3><p>Le cose normali possono diventare avventure.</p></article></div></div></section>
 </main>
 <footer class="site-footer">
       <div class="footer-inner container">
@@ -196,4 +207,23 @@
         </div>
         <p class="footer-motto">Più avventure.<br />Ogni giorno. <span aria-hidden="true">♡</span></p>
       </div>
-    </footer><script>document.addEventListener('DOMContentLoaded',()=>{const audio=document.getElementById('balla-con-noi-audio');document.querySelectorAll('.approved-audio-hit,.approved-mobile-play').forEach(b=>b.addEventListener('click',()=>{if(audio.paused){audio.play();b.textContent='❚❚ In riproduzione'}else{audio.pause();b.textContent='▶ Ascolta il brano completo'}}));audio?.addEventListener('ended',()=>document.querySelectorAll('.approved-mobile-play').forEach(b=>b.textContent='▶ Ascolta il brano completo'));});</script></body></html>
+    </footer><script>
+document.addEventListener('DOMContentLoaded', () => {
+  const audio = document.getElementById('balla-con-noi-audio');
+  const button = document.querySelector('.approved-mobile-play');
+  const volume = document.getElementById('balla-volume');
+  if (!audio || !button || !volume) return;
+  const sync = () => {
+    button.textContent = audio.paused ? '▶ Ascolta il brano completo' : '❚❚ Metti in pausa';
+    button.setAttribute('aria-pressed', String(!audio.paused));
+    volume.value = String(audio.volume);
+  };
+  button.addEventListener('click', async () => {
+    if (!audio.paused) { audio.pause(); return; }
+    try { await audio.play(); } catch { button.textContent = 'Impossibile riprodurre il brano. Riprova.'; }
+  });
+  volume.addEventListener('input', () => { audio.volume = Number(volume.value); });
+  ['play', 'pause', 'ended', 'volumechange'].forEach(event => audio.addEventListener(event, sync));
+  sync();
+});
+</script></body></html>
