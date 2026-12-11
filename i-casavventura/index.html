@@ -85,10 +85,10 @@
 .club-hero h1{font-size:clamp(3rem,4.5vw,4.65rem);text-wrap:balance}
 .mission-library{margin-top:0}
 .mission-club-form p{margin-bottom:0}
-.approved-dance-desktop audio{display:block;position:absolute;left:60.8%;top:57%;width:31.6%;height:7.3%;border-radius:999px}
+.approved-dance-desktop audio{display:none}
+.approved-dance-desktop .approved-audio-hit{left:60.8%;top:57%;width:31.6%;height:7.3%;display:flex;align-items:center;justify-content:center;gap:.6em;background:#fbf6ed;color:var(--color-teal-dark);font:800 clamp(10px,1.3vw,20px)/1 var(--font-body);border:0;border-radius:999px;cursor:pointer}
+.approved-dance-desktop .approved-audio-hit:focus-visible{outline:3px solid var(--color-orange);outline-offset:3px}
 .approved-dance-desktop .approved-video-hit{display:flex;align-items:center;justify-content:center;gap:.45em;background:#f4511e;color:#fff;font:800 clamp(12px,1.65vw,25px)/1 var(--font-body);text-decoration:none;box-shadow:0 3px 4px rgba(73,34,8,.35)}
-.approved-mobile-volume{display:flex;align-items:center;gap:14px;color:var(--color-teal-dark);font-weight:800;margin:0 0 16px}
-.approved-mobile-volume input{flex:1;accent-color:var(--color-orange)}
 @media(max-width:760px){.club-hero h1{font-size:clamp(2.5rem,10vw,3rem)}.approved-dance-desktop audio{display:none}}
 
 </style></head>
@@ -163,7 +163,8 @@
 <section class="club-section club-dance club-dance-approved" aria-label="Balla con noi">
   <div class="approved-dance-desktop">
     <img loading="lazy" decoding="async" src="../public/i-casavventura/balla-con-noi-desktop.webp" alt="Balla con noi di CasAvventura: Alex, Eugenio, Bimbi e Jasper" />
-    <audio id="balla-con-noi-audio" controls preload="none" aria-label="Ascolta Balla con noi"><source src="../public/i-casavventura/balla-con-noi.mp3" type="audio/mpeg"></audio>
+    <audio id="balla-con-noi-audio" preload="none" aria-label="Ascolta Balla con noi"><source src="../public/i-casavventura/balla-con-noi.mp3" type="audio/mpeg"></audio>
+    <button class="approved-audio-hit" type="button" aria-controls="balla-con-noi-audio" aria-label="Ascolta Balla con noi" aria-pressed="false">▶ Ascolta il brano</button>
     <a class="approved-video-hit" href="https://youtube.com/shorts/-8sJJFfC57g" target="_blank" rel="noopener noreferrer">Impara i primi passi <span aria-hidden="true">→</span></a>
   </div>
   <div class="approved-dance-mobile">
@@ -174,7 +175,6 @@
       <p>Qui Jasper commenta tutto, Bimbi inventa piani improbabili e ogni giorno può diventare una Missione.</p>
       <p class="approved-mobile-strong">Impara il ballo di CasAvventura e balla insieme a noi!</p>
       <button class="approved-mobile-play" type="button" aria-controls="balla-con-noi-audio" aria-pressed="false">▶ Ascolta il brano completo</button>
-      <label class="approved-mobile-volume" for="balla-volume">Volume <input type="range" id="balla-volume" min="0" max="1" step="0.05" value="1" aria-controls="balla-con-noi-audio"></label>
       <a class="button button-primary" href="https://youtube.com/shorts/-8sJJFfC57g" target="_blank" rel="noopener noreferrer">Impara i primi passi →</a>
     </div>
   </div>
@@ -210,20 +210,27 @@
     </footer><script>
 document.addEventListener('DOMContentLoaded', () => {
   const audio = document.getElementById('balla-con-noi-audio');
-  const button = document.querySelector('.approved-mobile-play');
-  const volume = document.getElementById('balla-volume');
-  if (!audio || !button || !volume) return;
+  const desktop = document.querySelector('.approved-audio-hit');
+  const mobile = document.querySelector('.approved-mobile-play');
+  if (!audio || !desktop || !mobile) return;
   const sync = () => {
-    button.textContent = audio.paused ? '▶ Ascolta il brano completo' : '❚❚ Metti in pausa';
-    button.setAttribute('aria-pressed', String(!audio.paused));
-    volume.value = String(audio.volume);
+    const playing = !audio.paused;
+    desktop.textContent = playing ? '❚❚ Metti in pausa' : '▶ Ascolta il brano';
+    mobile.textContent = playing ? '❚❚ Metti in pausa' : '▶ Ascolta il brano completo';
+    for (const button of [desktop, mobile]) {
+      button.setAttribute('aria-pressed', String(playing));
+      button.setAttribute('aria-label', playing ? 'Metti in pausa Balla con noi' : 'Ascolta Balla con noi');
+    }
   };
-  button.addEventListener('click', async () => {
+  const toggle = async () => {
     if (!audio.paused) { audio.pause(); return; }
-    try { await audio.play(); } catch { button.textContent = 'Impossibile riprodurre il brano. Riprova.'; }
-  });
-  volume.addEventListener('input', () => { audio.volume = Number(volume.value); });
-  ['play', 'pause', 'ended', 'volumechange'].forEach(event => audio.addEventListener(event, sync));
+    try { await audio.play(); } catch {
+      desktop.textContent = mobile.textContent = 'Impossibile riprodurre. Riprova.';
+    }
+  };
+  desktop.addEventListener('click', toggle);
+  mobile.addEventListener('click', toggle);
+  ['play', 'pause', 'ended'].forEach(event => audio.addEventListener(event, sync));
   sync();
 });
 </script></body></html>
