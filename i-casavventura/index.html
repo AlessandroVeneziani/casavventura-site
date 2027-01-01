@@ -113,7 +113,8 @@ document.head.appendChild(gaScript);
 
 .club-hero-video{border-radius:16px;aspect-ratio:16/9;object-fit:cover}.club-hero-fallback{display:none}@media (prefers-reduced-motion:reduce){.club-hero-video{display:none}.club-hero-fallback{display:block}}
 .mission-feature{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;overflow:hidden;background:#fff;border-radius:var(--radius-card);box-shadow:var(--shadow-soft)}.mission-feature-image{height:100%;min-height:320px}.mission-feature-image img{display:block;width:100%;height:100%;object-fit:cover}.mission-feature-copy{padding:clamp(28px,4vw,56px)}.mission-feature-copy h3{margin:0 0 16px;font:700 clamp(2.2rem,4vw,3.8rem)/1.02 var(--font-display);color:var(--color-teal-dark)}.mission-feature-copy h3 span{color:var(--color-orange)}.mission-feature-copy p:not(.club-label){font-size:1.05rem;line-height:1.55}.mission-feature-copy .mission-feature-facts{font-weight:700;color:var(--color-teal-dark);margin:18px 0 23px}@media(max-width:760px){.mission-feature{grid-template-columns:1fr}.mission-feature-image{min-height:0;aspect-ratio:3/2}.mission-feature-copy .button{width:100%;justify-content:center}}
-.mission-club-form .club-newsletter-iframe { display:none; border:0; width:100%; min-height:900px; background:transparent; border-radius:14px; }
+.mission-club-form .club-newsletter-iframe { display:none; border:0; width:100%; height:740px; background:transparent; border-radius:14px; }
+@media(max-width:560px){.mission-club-form .club-newsletter-iframe{height:900px}}
 .mission-club-form .club-newsletter-iframe[src^="https://079aa533.sibforms.com/"] { display:block; }
 .mission-club-form .club-newsletter-fallback { margin-top:14px; text-align:center; font-size:.9rem; color:var(--color-muted); }
 .mission-club-form .club-newsletter-fallback a { color:var(--color-teal-dark); text-decoration:underline; }
