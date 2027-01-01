@@ -41,6 +41,58 @@ document.head.appendChild(gaScript);
     <link rel="preload" href="referenza/hero.png" as="image" fetchpriority="high" />
     <link rel="preload" href="referenza/fonts/X7nP4b87HvSqjb_WIi2yDCRwoQ_k7367_B-i2yQag0-mac3OFiXMFg.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="styles.css" />
+    <style>
+      /* Keep the consent-blocked trailer useful without loading YouTube. */
+      .trailer-player { position: relative; }
+      .trailer-player .trailer-consent {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(5px, 1.3vw, 14px);
+        padding: 10px 16px;
+        color: #fff;
+        text-align: center;
+      }
+      .trailer-consent-icon {
+        display: grid;
+        place-items: center;
+        width: clamp(26px, 5vw, 54px);
+        aspect-ratio: 1;
+        border: 2px solid currentColor;
+        border-radius: 50%;
+        font-size: clamp(12px, 2vw, 24px);
+        line-height: 1;
+      }
+      .trailer-consent strong {
+        font-family: var(--font-display);
+        font-size: clamp(16px, 2.4vw, 27px);
+        line-height: 1.12;
+      }
+      .trailer-consent p {
+        margin: 0;
+        max-width: 340px;
+        font-size: clamp(12px, 1.5vw, 16px);
+        line-height: 1.35;
+        color: #fff;
+      }
+      .trailer-consent .button {
+        min-height: 40px;
+        padding: 8px 15px;
+        font-size: clamp(12px, 1.4vw, 15px);
+        background: #ff641f;
+        color: #152c30;
+      }
+      .trailer-consent .button:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 3px;
+      }
+      .trailer-player iframe { position: absolute; inset: 0; visibility: hidden; }
+      .trailer-player iframe[src^="https://www.youtube-nocookie.com/embed/"] { visibility: visible; }
+      .trailer-player iframe[src^="https://www.youtube-nocookie.com/embed/"] + .trailer-consent { display: none; }
+    </style>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -180,6 +232,12 @@ document.head.appendChild(gaScript);
           </div>
           <div class="trailer-player">
             <iframe class="_iub_cs_activate" data-iub-purposes="3" data-suppressedsrc="https://www.youtube-nocookie.com/embed/9OMfd0qINvo?rel=0" src="about:blank" title="Benvenuti a CasAvventura — Trailer ufficiale" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <div class="trailer-consent">
+              <span class="trailer-consent-icon" aria-hidden="true">▶</span>
+              <strong>La tua prossima avventura ti aspetta!</strong>
+              <p>Per guardare il video, consenti i cookie per i contenuti YouTube (Esperienza).</p>
+              <a class="button button-primary iubenda-cs-preferences-link" href="https://www.iubenda.com/privacy-policy/66451188/cookie-policy">Gestisci preferenze cookie</a>
+            </div>
           </div>
         </div>
       </section>
