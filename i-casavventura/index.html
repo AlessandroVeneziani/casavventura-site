@@ -78,7 +78,7 @@ document.head.appendChild(gaScript);
 .mission-club-card img{width:48px;height:48px;object-fit:contain;margin-bottom:16px}
 .mission-club-card h3,.mission-library-card h3,.mission-club-form h3{margin:0 0 9px;color:var(--color-teal-dark);font:700 1.25rem/1.15 var(--font-display)}
 .mission-club-card p,.mission-library-card p{margin:0;color:var(--color-text);line-height:1.5}
-.mission-club-form{max-width:780px;margin:32px auto 0;padding:clamp(24px,4vw,38px);background:var(--color-parchment);border-radius:var(--radius-card)}
+.mission-club-form{max-width:780px;margin:38px auto 0;padding:0;background:transparent}
 .mission-club-form>p{margin:0 0 20px;color:var(--color-text)}
 .mission-club-form label:not(.mission-consent){display:block;font-weight:800;margin-bottom:8px}
 .mission-club-fields{display:flex;gap:12px;align-items:stretch}
@@ -98,7 +98,7 @@ document.head.appendChild(gaScript);
 .mission-library-card p:not(.club-label){margin-bottom:20px}
 .mission-library-card .button{margin-top:auto}
 @media(max-width:850px){.mission-club-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-library-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.mission-club-cards{grid-template-columns:1fr}.mission-club-fields{flex-direction:column}.mission-club-fields .button,.mission-library-card .button{width:100%}.mission-club-form{padding:24px 18px}}
+@media(max-width:560px){.mission-club-cards{grid-template-columns:1fr}.mission-club-fields{flex-direction:column}.mission-club-fields .button,.mission-library-card .button{width:100%}.mission-club-form{padding:0}}
 
 
 /* Rifinitura della gerarchia e controlli audio reali. */
@@ -113,9 +113,10 @@ document.head.appendChild(gaScript);
 
 .club-hero-video{border-radius:16px;aspect-ratio:16/9;object-fit:cover}.club-hero-fallback{display:none}@media (prefers-reduced-motion:reduce){.club-hero-video{display:none}.club-hero-fallback{display:block}}
 .mission-feature{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:center;overflow:hidden;background:#fff;border-radius:var(--radius-card);box-shadow:var(--shadow-soft)}.mission-feature-image{height:100%;min-height:320px}.mission-feature-image img{display:block;width:100%;height:100%;object-fit:cover}.mission-feature-copy{padding:clamp(28px,4vw,56px)}.mission-feature-copy h3{margin:0 0 16px;font:700 clamp(2.2rem,4vw,3.8rem)/1.02 var(--font-display);color:var(--color-teal-dark)}.mission-feature-copy h3 span{color:var(--color-orange)}.mission-feature-copy p:not(.club-label){font-size:1.05rem;line-height:1.55}.mission-feature-copy .mission-feature-facts{font-weight:700;color:var(--color-teal-dark);margin:18px 0 23px}@media(max-width:760px){.mission-feature{grid-template-columns:1fr}.mission-feature-image{min-height:0;aspect-ratio:3/2}.mission-feature-copy .button{width:100%;justify-content:center}}
-.mission-club-form .club-newsletter-iframe { display:none; border:0; width:100%; min-height:760px; background:white; border-radius:14px; }
+.mission-club-form .club-newsletter-iframe { display:none; border:0; width:100%; min-height:900px; background:transparent; border-radius:14px; }
 .mission-club-form .club-newsletter-iframe[src^="https://079aa533.sibforms.com/"] { display:block; }
-.mission-club-form .club-newsletter-fallback { margin-top:16px; font-size:.95rem; }
+.mission-club-form .club-newsletter-fallback { margin-top:14px; text-align:center; font-size:.9rem; color:var(--color-muted); }
+.mission-club-form .club-newsletter-fallback a { color:var(--color-teal-dark); text-decoration:underline; }
 </style></head>
 <body class="club-page"><a class="skip-link" href="#main-content">Vai al contenuto</a>
 <header class="site-header">
@@ -176,9 +177,7 @@ document.head.appendChild(gaScript);
    <article class="mission-club-card"><img src="../public/i-casavventura/home-lampadina.webp" alt=""><h3>Giochi e indovinelli</h3><p>Piccole sfide per continuare a giocare.</p></article>
    <article class="mission-club-card"><img src="../public/i-casavventura/home-cuore.webp" alt=""><h3>Le prossime Missioni</h3><p>Nuove avventure per le famiglie che scelgono di ricevere gli aggiornamenti.</p></article>
   </div>
-  <div class="mission-club-form" aria-labelledby="club-form-title">
-   <h3 id="club-form-title">Genitori, la prossima Missione è per voi!</h3>
-   <p>Iscrivetevi alla newsletter per ricevere novità, indovinelli e nuove avventure da CasAvventura. Dopo aver confermato l’iscrizione tramite email, riceverete in regalo la Missione stampabile <strong>La Chiave della Casa</strong>.</p>
+  <div class="mission-club-form" aria-label="Iscrizione al Club delle Missioni">
    <iframe class="_iub_cs_activate club-newsletter-iframe" data-iub-purposes="3" data-suppressedsrc="https://079aa533.sibforms.com/v2/serve/MUIFAPFpeAPBTgLkVmNxYxVFSoXyeaVFUAbIoLcyhiOPqm3fXQQ0_Best7hIOJJE_McJpD3QvNg8lOR-X0S9LoOAXbcYHnqGpCsLGGb3gvuvaQXH2p6v4hX5lhcFjeUkAk_At4y8gObYmg5ttps4AKEwmlXbDEOp4ZfbbMECykdn_PTRY5jLA9k6bFdGmVAIFYdjmZGVBxqKQowh1g==" src="about:blank" title="Iscrizione alla newsletter CasAvventura" loading="lazy"></iframe>
    <p class="club-newsletter-fallback">Se il modulo non è visibile, <a href="https://079aa533.sibforms.com/serve/MUIFAPFpeAPBTgLkVmNxYxVFSoXyeaVFUAbIoLcyhiOPqm3fXQQ0_Best7hIOJJE_McJpD3QvNg8lOR-X0S9LoOAXbcYHnqGpCsLGGb3gvuvaQXH2p6v4hX5lhcFjeUkAk_At4y8gObYmg5ttps4AKEwmlXbDEOp4ZfbbMECykdn_PTRY5jLA9k6bFdGmVAIFYdjmZGVBxqKQowh1g==" target="_blank" rel="noopener noreferrer">apri il modulo di iscrizione Brevo</a>.</p>
   </div>
